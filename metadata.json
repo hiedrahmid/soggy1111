@@ -1,0 +1,6 @@
+{
+  "name": "مندي المدينة",
+  "description": "الصفحة التعريفية الرسمية لمطعم مندي المدينة في البصرة - نكهات المندي الأصيلة، أرز فاخر، ولحوم طازجة مطهوة بالطريقة التقليدية لزيادة الطلبات والاتصالات.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
